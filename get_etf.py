@@ -74,7 +74,8 @@ TICKERS = {
     "LU1681047236": "V50A.DE",
     "JE00B1VS3770": "PHAU.L",
     "LU0950672807": "CANA.MI",
-    "IE00B8FHGS14": "MVOL.L"
+    "IE00B8FHGS14": "MVOL.L",
+    "NL0011683594": "TDIV.AS"
 }
 
 NAMES = {
@@ -88,14 +89,15 @@ NAMES = {
     "LU1681047236": "Amundi Core EURO STOXX 50 UCITS ETF EUR (Acc)",
     "JE00B1VS3770": "WisdomTree Physical Gold (ETC)",
     "LU0950672807": "UBS MSCI Canada UCITS ETF CAD (Acc)",
-    "IE00B8FHGS14": "iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc)"
+    "IE00B8FHGS14": "iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc)",
+    "NL0011683594": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF"
 }
 
 # Terms highlighted with a colored <span> inside the "name" cell of the HTML
 # report (see highlight_terms/render_name below). Manually maintained, like
 # NAMES itself - add an entry here whenever a future ETF introduces a new
 # company/currency not already listed.
-COMPANIES = ["Invesco", "HSBC", "iShares", "Vanguard", "Amundi", "WisdomTree", "UBS"]
+COMPANIES = ["Invesco", "HSBC", "iShares", "Vanguard", "Amundi", "WisdomTree", "UBS", "VanEck"]
 FUND_TYPES = ["UCITS ETF", "ETC"]
 CURRENCIES = ["USD", "EUR", "CAD"]
 ACC_DIST_TERMS = ["Acc", "Dist"]
@@ -115,7 +117,8 @@ FUND_SIZE = {
     "LU1681047236": "$4.1B",
     "JE00B1VS3770": "$6.3B",
     "LU0950672807": "$0.7B",
-    "IE00B8FHGS14": "$2.9B"
+    "IE00B8FHGS14": "$2.9B",
+    "NL0011683594": "€10.5B"
 }
 
 INDEX_DESCRIPTION = {
@@ -129,7 +132,8 @@ INDEX_DESCRIPTION = {
     "LU1681047236": "EURO STOXX 50 (50 largest companies in the eurozone).",
     "JE00B1VS3770": "Spot price of gold in US Dollar.",
     "LU0950672807": "MSCI Canada index (largest and most liquid Canadian stocks).",
-    "IE00B8FHGS14": "MSCI World Minimum Volatility (developed-market stocks from 23 countries, weighted to minimize overall risk)."
+    "IE00B8FHGS14": "MSCI World Minimum Volatility (developed-market stocks from 23 countries, weighted to minimize overall risk).",
+    "NL0011683594": "Morningstar Developed Markets Large Cap Dividend Leaders (large-cap dividend-paying stocks from developed markets)."
 }
 
 CURRENCY = {
@@ -143,7 +147,8 @@ CURRENCY = {
     "LU1681047236": "EUR",
     "JE00B1VS3770": "USD",
     "LU0950672807": "CAD",
-    "IE00B8FHGS14": "USD"
+    "IE00B8FHGS14": "USD",
+    "NL0011683594": "EUR"
 }
 
 POLICY = {
@@ -158,6 +163,7 @@ POLICY = {
     "JE00B1VS3770": "Acc.",
     "LU0950672807": "Acc.",
     "IE00B8FHGS14": "Acc.",
+    "NL0011683594": "Distr.",
 }
 
 REPLICATION = {
@@ -171,7 +177,8 @@ REPLICATION = {
     "LU1681047236": "Phys",
     "JE00B1VS3770": "Phys",
     "LU0950672807": "Phys",
-    "IE00B8FHGS14": "Phys"
+    "IE00B8FHGS14": "Phys",
+    "NL0011683594": "Phys"
 }
 
 TER = {
@@ -185,7 +192,8 @@ TER = {
     "LU1681047236": "0.09%",
     "JE00B1VS3770": "0.39%",
     "LU0950672807": "0.33%",
-    "IE00B8FHGS14": "0.30%"
+    "IE00B8FHGS14": "0.30%",
+    "NL0011683594": "0.38%"
 }
 
 HOLDINGS = {
@@ -199,7 +207,8 @@ HOLDINGS = {
     "LU1681047236": "56",
     "JE00B1VS3770": "-",
     "LU0950672807": "84",
-    "IE00B8FHGS14": "296"
+    "IE00B8FHGS14": "296",
+    "NL0011683594": "100"
 }
 
 # ISO format (YYYY-MM-DD) - source dates were given as DD/MM/YYYY.
@@ -214,7 +223,8 @@ START_DATE = {
     "LU1681047236": "2008-09-16",
     "JE00B1VS3770": "2007-04-24",
     "LU0950672807": "2017-07-13",
-    "IE00B8FHGS14": "2012-11-30"
+    "IE00B8FHGS14": "2012-11-30",
+    "NL0011683594": "2016-05-22"
 }
 
 # Raw HTML (written to the report unescaped), so the source name can be a link.
